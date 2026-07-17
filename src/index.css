@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'Poppins', sans-serif;
+  --font-display: 'Poppins', sans-serif;
+  
+  --color-bg-dark: #070a13;
+  --color-bg-card: #0f172a;
+  --color-bg-card-hover: #1e293b;
+  
+  --color-accent-teal: #14b8a6;
+  --color-accent-teal-glow: rgba(20, 184, 166, 0.15);
+  --color-accent-blue: #3b82f6;
+  --color-accent-blue-glow: rgba(59, 130, 246, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #070a13;
+  color: #e2e8f0;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  background-color: #070a13;
+  margin: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #070a13;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Glow effects */
+.glow-teal {
+  box-shadow: 0 0 40px var(--color-accent-teal-glow);
+}
+.glow-blue {
+  box-shadow: 0 0 40px var(--color-accent-blue-glow);
+}
+
+/* Timeline Custom SVG animations */
+@keyframes drawPath {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.timeline-line {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: drawPath 2s ease forwards;
+}
+
+/* Text Selection */
+::selection {
+  background-color: #14b8a6;
+  color: #070a13;
+}
