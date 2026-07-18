@@ -15,6 +15,7 @@ const navItems: NavItem[] = [
   { label: 'Projects', id: 'projects' },
   { label: 'Skills', id: 'skills' },
   { label: 'Certifications', id: 'certifications' },
+  { label: 'Achievements', id: 'achievements' },
   { label: 'Contact', id: 'contact' },
 ];
 
